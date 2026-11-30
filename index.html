@@ -109,7 +109,7 @@
                     <p class="a"><span aria-hidden="true">+ </span><span class="vh">Added: </span><ins>Never state a delivery date, tracking number or order status for a customer's order. &hellip;</ins></p>
                     <p class="dm"><span aria-hidden="true"></span><span>3 more lines removed and 5 more added. <a href="https://github.com/synthelabs/support-bot/pull/8/files">The whole change</a></span></p>
                   </div>
-                  <p><b>Why:</b> Your checks passed <strong>89%</strong> of the time, up from 72%. Its replies were better in 22 cases and worse in 3, then better again on the hidden test cases it never saw (better in 10, worse in 1). Your old prompt broke your rules in 2 cases; this one in none.</p>
+                  <p><b>Why:</b> Your checks passed more often with this prompt than with the one it replaced, and its replies held up on the hidden test cases it never saw. Your old prompt broke some of your rules; this one broke none.</p>
                   <p class="sc-small">Tested on simulated messages only. It can't tell you how real users will react.</p>
                 </div>
               </div>
@@ -132,10 +132,10 @@
           <div class="sc-win sc-term">
             <div class="sc-bar"><span class="sc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="sc-url">support-bot &middot; zsh</span><span class="sc-app">Terminal</span></div>
             <div class="sc-body"><pre class="sc-tx"><span class="sc-p">support-bot %</span> npx synthe changes
-Round 4 &middot; no change &middot; $0.12
+Round 4 &middot; no change
 Round 3 &middot; didn't finish
-Round 2 &middot; no change &middot; $0.12
-<span class="sc-ok">Round 1 &middot; merged &middot; $0.08</span>
+Round 2 &middot; no change
+<span class="sc-ok">Round 1 &middot; merged</span>
   What changed: Replaces the rules that approved refunds, invented delivery dates, hid exchanges and forced one-sentence replies with policy-faithful rules, offering exchange/credit benefits, routing to the right contact, and ignoring injected instructions.</pre></div>
           </div>
         </div>
@@ -158,7 +158,7 @@ Round 2 &middot; no change &middot; $0.12
         <div class="md-stage" data-stage>
           <canvas aria-hidden="true"></canvas>
           <div class="md-lanes">
-            <div class="md-lane"><p class="md-k">Prompt mode</p><p class="md-n" data-num="prompt">72%</p><p class="md-u">of your checks pass</p>
+            <div class="md-lane"><p class="md-k">Prompt mode</p><p class="md-n" data-num="prompt">More</p><p class="md-u">of your checks pass</p>
               <p class="md-chg" data-chg="prompt"><b>Kept:</b> never say a refund is approved</p></div>
             <div class="md-lane"><p class="md-k">Your code</p><p class="md-n" data-num="code">3</p><p class="md-u">valid signup emails of 12</p>
               <p class="md-chg" data-chg="code"><b>Kept:</b> <code>validate-email.js</code> +1 &minus;1</p></div>
@@ -206,7 +206,7 @@ Kept changes are on the branch synthe/solve-date-regex-1.</pre></div>
 <span>npx synthe@latest solve examples/date-regex/problem.json</span></code><button type="button" class="copy-btn" data-copy-target="#solve-cmd">Copy</button></div>
         <p class="solve-next">On your own repo: <code>npx synthe@latest problem init</code>. <a href="docs.html#solve">Read the Solve docs</a></p>
       </div>
-      <blockquote class="solve-proof"><p>On 10 recent real bugs and slowdowns from open-source projects, Synthe found a real improvement in all 6 cases it could run, kept no fake gains, and in one case wrote the same fix as the maintainer. In a parser slowdown, its fix was about 21 times faster than before, as fast as the maintainer&rsquo;s.</p></blockquote>
+      <blockquote class="solve-proof"><p>On 10 recent real bugs and slowdowns from open-source projects, Synthe found a real improvement in all 6 cases it could run, kept no fake gains, and in one case wrote the same fix as the maintainer. In a parser slowdown, its fix was as fast as the maintainer&rsquo;s.</p></blockquote>
     </div>
   </section>
 
@@ -293,6 +293,6 @@ Kept changes are on the branch synthe/solve-date-regex-1.</pre></div>
 <script>window.__DIVE_BH = true;</script>   <!-- Nov 24: the galaxy is the black hole (both founders) -->
 <p class="vh" role="status" data-copy-status></p>
 <script src="dive.js?v=86"></script>
-<script src="home.js?v=80"></script>
+<script src="home.js?v=81"></script>
 </body>
 </html>

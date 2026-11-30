@@ -2,7 +2,7 @@
    (improve mode). Each change Synthe tries rises from below. A change that is not clearly better meets the bar,
    turns rose and falls away; a clear win passes through, lands in the file above, the changed lines are
    replaced, and the lane's number moves. Real runs, real order and real ratio:
-   prompt: synthelabs/support-bot rounds 1-4 (Nov 3, 2026): 1 kept of 6 tried, checks 72% -> 89%;
+   prompt: synthelabs/support-bot rounds 1-4 (Nov 3, 2026): 1 kept of 6 tried, checks passed more often after the kept round;
    code: a small signup app, release build (Nov 7, 2026): round 1 broke a test, round 2 kept, 3 -> 12.
    Plays once when it comes into view; reduced motion shows the last frame; Reduce motion stops it. */
 import * as THREE from 'three';
@@ -17,7 +17,7 @@ const inq = (t) => { t = clamp(t, 0, 1); return t * t; };
 
 /* each lane: the file's lines (as lengths, 0..1), which lines change, and the changes tried in order */
 const LANES = [
-  { id: 'prompt', from: 72, to: 89, fmt: (v) => Math.round(v) + '%',
+  { id: 'prompt', from: 0, to: 0, fmt: () => 'More',
     lines: [0.92, 0.78, 0.86, 0.6, 0.9, 0.7, 0.82, 0.5], changed: [1, 2], next: [0.96, 0.74],
     tries: [
       { at: 0.0, win: true },
