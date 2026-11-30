@@ -141,7 +141,7 @@
   var mdSec = $('[data-md]');
   if (mdSec) {
     var mdSteps = $$('[data-steps] li', mdSec), mdApi = null, mdCur = -2;
-    var mdStatic = function () { mdSec.classList.add('md-static'); $('[data-num="prompt"]', mdSec).textContent = '89%'; $('[data-num="code"]', mdSec).textContent = '12'; mdSteps.forEach(function (li) { li.classList.add('on'); }); };
+    var mdStatic = function () { mdSec.classList.add('md-static'); $('[data-num="prompt"]', mdSec).textContent = 'More'; $('[data-num="code"]', mdSec).textContent = '12'; mdSteps.forEach(function (li) { li.classList.add('on'); }); };
     var mdStep = function () {
       if (!mdApi || reduce) return;
       var r = mdSec.getBoundingClientRect(), span = r.height - window.innerHeight, p = Math.min(1, Math.max(0, -r.top / Math.max(1, span)));
@@ -151,7 +151,7 @@
       if (s >= 0) mdApi.beat(s);
     };
     var mdLoad = function () {
-      import('./modes.js?v=17').then(function (m) { return m.start(mdSec); })
+      import('./modes.js?v=18').then(function (m) { return m.start(mdSec); })
         .then(function (api) { mdApi = api; mdStep(); })
         .catch(function () { mdStatic(); });
     };
